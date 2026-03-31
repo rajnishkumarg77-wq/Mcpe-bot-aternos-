@@ -1,0 +1,2 @@
+# Mcpe-bot-aternos-
+Bot
